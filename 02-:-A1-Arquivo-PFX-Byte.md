@@ -1,8 +1,8 @@
 Exemplo de Configuração onde o A1 esta salvo no formato Byte (Quando foi salvo no Banco de dados)
 
-    import br.com.samuelweb.certificado.Certificado;
-    import br.com.samuelweb.certificado.CertificadoService;
-    import br.com.samuelweb.certificado.exception.CertificadoException;
+    import br.com.swconsultoria.certificado.Certificado;
+    import br.com.swconsultoria.certificado.CertificadoService;
+    import br.com.swconsultoria.certificado.exception.CertificadoException;
     
     import java.io.File;
     import java.io.FileInputStream;
