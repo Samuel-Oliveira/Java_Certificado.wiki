@@ -1,9 +1,9 @@
 Exemplo de Configuração onde existe mas de 1 aparelho na maquina, dai deve se passar o Alias do Certificado desejado:
 
-    import br.com.samuelweb.certificado.Certificado;
-    import br.com.samuelweb.certificado.CertificadoService;
-    import br.com.samuelweb.certificado.TipoCertificadoA3;
-    import br.com.samuelweb.certificado.exception.CertificadoException;
+    import br.com.swconsultoria.certificado.Certificado;
+    import br.com.swconsultoria.certificado.CertificadoService;
+    import br.com.swconsultoria.certificado.TipoCertificadoA3;
+    import br.com.swconsultoria.certificado.exception.CertificadoException;
     
     import java.io.File;
     import java.io.FileInputStream;
