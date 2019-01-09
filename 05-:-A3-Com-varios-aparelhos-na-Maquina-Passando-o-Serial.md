@@ -1,9 +1,9 @@
 Exemplo onde Existe mais de um aparelho na maquina e existe conflito de alias, dai deve se passar o serial do Token.
 
-    import br.com.samuelweb.certificado.Certificado;
-    import br.com.samuelweb.certificado.CertificadoService;
-    import br.com.samuelweb.certificado.TipoCertificadoA3;
-    import br.com.samuelweb.certificado.exception.CertificadoException;
+    import br.com.swconsultoria.certificado.Certificado;
+    import br.com.swconsultoria.certificado.CertificadoService;
+    import br.com.swconsultoria.certificado.TipoCertificadoA3;
+    import br.com.swconsultoria.certificado.exception.CertificadoException;
     
     import java.io.File;
     import java.io.FileInputStream;
