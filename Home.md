@@ -10,7 +10,7 @@ Meu nome é Samuel Oliveira, sou desenvolvedor Java a 8 Anos e atualmente trabal
 - **04 : A3 Com varios aparelhos na Maquina** : https://github.com/Samuel-Oliveira/Java_Certificado/wiki/04-:-A3-Com-varios-aparelhos-na-Maquina
 - **05 : A3 Com varios aparelhos na Maquina Passando o Serial** : https://github.com/Samuel-Oliveira/Java_Certificado/wiki/05-:-A3-Com-varios-aparelhos-na-Maquina-Passando-o-Serial
 - **06 : Repositorio Windows** : https://github.com/Samuel-Oliveira/Java_Certificado/wiki/06-:-Repositorio-Windows
-- **07 : Certificado por CNPJ** : https://github.com/Samuel-Oliveira/Java_Certificado/wiki/07-:-Certificado-por-CNPJ
+- **07 : Certificado por CNPJ/CPF** : https://github.com/Samuel-Oliveira/Java_Certificado/wiki/07-:-Certificado-por-CNPJ
 
 Qualquer Duvida e sugestão, sita-se a vontade para me escrever.
 
