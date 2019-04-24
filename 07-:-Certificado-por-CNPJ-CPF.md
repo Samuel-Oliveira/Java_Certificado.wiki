@@ -15,7 +15,7 @@ Exemplo de como pegar o certificado pelo CNPJ (Usando Repositorio Windows)
 
         public static void main(String[] args) {
             try {
-                Certificado certificado = certificadoCnpj();
+                Certificado certificado = certificadoCnpjCpf();
 
                 System.out.println("Alias Certificado :" + certificado.getNome());
                 System.out.println("Dias Restantes Certificado :" + certificado.getDiasRestantes());
@@ -30,10 +30,10 @@ Exemplo de como pegar o certificado pelo CNPJ (Usando Repositorio Windows)
             }
         }
 
-        private static Certificado certificadoCnpj() throws CertificadoException {
+        private static Certificado certificadoCnpjCpf() throws CertificadoException {
 
             String cnpj = "99999999999999";
-            return CertificadoService.getCertificadoByCnpj(cnpj);
+            return CertificadoService.getCertificadoByCnpjCpf(cnpj);
 
         }
     }
